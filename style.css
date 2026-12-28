@@ -782,3 +782,17 @@ footer .wrap {
     .btn-resume span { display: none; }
     .btn-resume { padding: 0 10px; }
 }
+
+.project-link {
+    align-self: flex-start;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.project-link:hover { text-decoration: underline; }
+
+/* An odd card left over after the featured one spans the full row */
+.projects > .project:last-child:nth-child(even) { grid-column: 1 / -1; }
+.creds > .cred:last-child:nth-child(odd) { grid-column: 1 / -1; }
